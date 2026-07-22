@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sao/project_repos/SF/build/_deps/sfml-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

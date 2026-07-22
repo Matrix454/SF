@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sao/project_repos/SF/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

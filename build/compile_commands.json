@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/sao/project_repos/SF/build/_deps/sheenbidi-build",
+  "command": "/usr/bin/cc -DSB_CONFIG_UNITY -I/home/sao/project_repos/SF/build/_deps/sheenbidi-src/Headers -I/home/sao/project_repos/SF/build/_deps/sheenbidi-src/Source -O3 -DNDEBUG -w -o CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o -c /home/sao/project_repos/SF/build/_deps/sheenbidi-src/Source/SheenBidi.c",
+  "file": "/home/sao/project_repos/SF/build/_deps/sheenbidi-src/Source/SheenBidi.c",
+  "output": "_deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o"
+}
+]

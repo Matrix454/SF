@@ -1,0 +1,2 @@
+/home/sao/project_repos/SF/CMakeFiles/edit_cache.dir
+/home/sao/project_repos/SF/CMakeFiles/rebuild_cache.dir
