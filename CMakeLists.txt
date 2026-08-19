@@ -14,7 +14,12 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(SFML)
 
 
-add_executable(SF main/main.cpp src/MainWindow/MainW.h src/MainWindow/MainW.cpp src/Characters/Freya/Freya.cpp src/Environment/Trees/Trees.cpp src/Environment/Background/BG.cpp)
+add_executable(SF main/main.cpp 
+                src/MainWindow/MainW.h 
+                src/MainWindow/MainW.cpp 
+                src/Characters/Freya/Freya.cpp 
+                src/Environment/Trees/Trees.cpp 
+                src/Environment/Background/BG.cpp)
 target_include_directories(SF PRIVATE src/MainWindow src/Characters)
 
 
